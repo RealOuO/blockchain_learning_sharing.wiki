@@ -12,7 +12,7 @@ http://blog.csdn.net/huangzfone/article/details/78720535
 ## 知乎上一篇比较全面的介绍比特币的回答：
 https://www.zhihu.com/question/22076666/answer/69638270
 
-# # 以太坊
+## 以太坊
 ## 资料：
 ### 以太坊官方地址：
 https://www.ethereum.org/
