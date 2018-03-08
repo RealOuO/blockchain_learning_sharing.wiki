@@ -9,9 +9,9 @@ http://blog.csdn.net/huangzfone/article/details/78720535
 
 ## 比特币说明
 
-## 知乎上一篇比较全面的介绍比特币的回答：
+### 知乎上一篇比较全面的介绍比特币的回答：
 https://www.zhihu.com/question/22076666/answer/69638270
-## 比特币的技术进阶（含中文比特币白皮书）
+### 比特币的技术进阶（含中文比特币白皮书）
 http://www.8btc.com/wiki/bitcoin-technical-principles
 
 ## 以太坊
