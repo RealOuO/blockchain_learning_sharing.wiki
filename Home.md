@@ -9,7 +9,27 @@ http://blog.csdn.net/huangzfone/article/details/78720535
 
 ## 比特币说明
 
-## ### 知乎上一篇比较全面的介绍比特币的回答：
+## 知乎上一篇比较全面的介绍比特币的回答：
 https://www.zhihu.com/question/22076666/answer/69638270
+
+# # 以太坊
+## 资料：
+### 以太坊官方地址：
+https://www.ethereum.org/
+### 以太坊中文Fans地址：
+http://ethfans.org/
+### 以太坊中文全资料地址：
+http://ethfans.org/wikis/Home
+### 一个还算可以的blog：
+http://wangxiaoming.com/blog/archives/
+
+## 开发工具：
+### remix-ide（智能合约开发ide）:
+https://github.com/ethereum/remix-ide
+### truffle（DApps框架）:
+https://github.com/trufflesuite/truffle
+### solidity(使用比较广泛的智能合约开发语言):
+https://github.com/ethereum/solidity
+
 
 
