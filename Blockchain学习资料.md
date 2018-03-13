@@ -44,7 +44,15 @@ http://www.ruanyifeng.com/blog/2018/01/cryptocurrency-tutorial.html
 
 ### 不装逼的比特币，区块链入门 （伪代码的描述比文字都好理解）
 https://danqi7.github.io/jekyll/original/2018/01/12/make-blockchain-uncool-again.html
-### 区块链100问
-http://tech.sina.com.cn/zt_d/blockchain_100/
 ### 不装B不扯蛋的区块链入门
 https://www.jianshu.com/p/6b67c87777ce
+### 区块链有什么优点与缺点？
+https://www.zhihu.com/question/266255742/answer/306784319
+### 区块链中若主链调整，失效区块上的交易如何处理？重新被矿工记账？还是直接作废了？
+https://www.zhihu.com/question/265478812
+
+## 视频资源
+### 区块链100问
+http://tech.sina.com.cn/zt_d/blockchain_100/
+### 详解比特币的原理和运行机制
+http://open.163.com/movie/2016/7/I/S/MBQU8RAT9_MBQU9CUIS.html
