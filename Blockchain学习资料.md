@@ -58,3 +58,6 @@ https://www.zhihu.com/question/265478812
 http://tech.sina.com.cn/zt_d/blockchain_100/
 ### 详解比特币的原理和运行机制
 http://open.163.com/movie/2016/7/I/S/MBQU8RAT9_MBQU9CUIS.html
+### 比特币入门 普林斯顿大学公开课
+https://www.bilibili.com/video/av7229397/
+https://www.bilibili.com/video/av7779073/
