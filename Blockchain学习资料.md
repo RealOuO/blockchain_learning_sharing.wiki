@@ -33,5 +33,18 @@ https://github.com/trufflesuite/truffle
 ### solidity(使用比较广泛的智能合约开发语言):
 https://github.com/ethereum/solidity
 
+## 区块链
+### 阮一峰博客系列
+* **区块链入门教程** 
+http://www.ruanyifeng.com/blog/2017/12/blockchain-tutorial.html
+* **比特币入门教程**
+http://www.ruanyifeng.com/blog/2018/01/bitcoin-tutorial.html
+* **加密货币的本质**
+http://www.ruanyifeng.com/blog/2018/01/cryptocurrency-tutorial.html
 
-
+### 不装逼的比特币，区块链入门 （伪代码的描述比文字都好理解）
+https://danqi7.github.io/jekyll/original/2018/01/12/make-blockchain-uncool-again.html
+### 区块链100问
+http://tech.sina.com.cn/zt_d/blockchain_100/
+### 不装B不扯蛋的区块链入门
+https://www.jianshu.com/p/6b67c87777ce
