@@ -34,6 +34,8 @@ https://github.com/trufflesuite/truffle
 https://github.com/ethereum/solidity
 
 ## 区块链
+### 区块链技术入门，涉及哪些编程语言？
+https://www.zhihu.com/question/46729645
 ### 阮一峰博客系列
 * **区块链入门教程** 
 http://www.ruanyifeng.com/blog/2017/12/blockchain-tutorial.html
